@@ -1,3 +1,28 @@
+# 🧠 NeuroFlow
+
+**Declarative Neural Network Development Language**
+
+[![PyPI version](https://badge.fury.io/py/neuroflow.svg)](https://badge.fury.io/py/neuroflow)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+
+NeuroFlow — это язык программирования для нейронных сетей, который делает разработку простой, интерактивной и прозрачной.
+
+## ✨ Особенности
+
+- 📝 **Декларативный синтаксис** — описывайте архитектуру, а не классы
+- 🔍 **LayerLens** — встроенный мониторинг весов и градиентов
+- 🎛️ **AutoTune** — автоматический подбор гиперпараметров
+- 🚀 **PolyDeploy** — экспорт в ONNX, TFLite, C++ одной командой
+- 📊 **LiveGraph** — визуализация архитектуры в реальном времени
+- 💻 **Jupyter Kernel** — интерактивная разработка в ноутбуках
+
+## 🚀 Быстрый старт
+
+### Установка
+
+```bash
+pip install neuroflow
 # NeuroFlow
 Все функции нейросетей встроены в язык
 Давай спроектируем концептуальный язык, который назовем **NeuroFlow**.
